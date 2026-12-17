@@ -1,25 +1,27 @@
 # Chaudhary Muhammad Ibrahim — Personal Portfolio
 
-Responsive portfolio built with HTML and CSS.
+Responsive editorial portfolio built with HTML, CSS and JavaScript.
 
-## Files
-- `index.html` — portfolio content
-- `style.css` — responsive styling
-- `assets/ibrahim-profile.png` — profile photo supplied for the website
+**Live site:** https://abdullah302786.github.io/chaudhary-ibrahim.github.io/
 
-## Review before submission
-- Confirm all personal details and achievements are accurate.
-- A LinkedIn profile URL was not provided, so the name is displayed without an unverified link. Add your real LinkedIn URL if desired.
-- Expand the Hospital Management System description with only the features you actually implemented.
+## About
 
-## Preview
-Open `index.html` in a browser. Keep the `assets` folder beside it so the portrait displays.
+Computer Engineering student at the Institute of Space Technology (IST), Islamabad. The portfolio presents my education, skills, projects, achievements and contact details.
 
-## Deploy with GitHub Pages
-1. Sign in at https://github.com/abdullah302786
-2. Create a **public** repository named `abdullah302786.github.io`.
-3. Upload `index.html`, `style.css`, `README.md`, and the complete `assets` folder to the repository root.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch `main` and folder `/(root)`, then click **Save**.
-7. After deployment, visit https://abdullah302786.github.io/
+## Project Structure
+
+CSS and JavaScript are kept in separate folders:
+
+- `index.html` — portfolio page (About, Education, Skills, Projects, Achievements, Contact)
+- `css/style.css` — all styling (external stylesheet)
+- `js/script.js` — mobile menu, scroll reveal animations, skill lines, active nav highlighting
+- `assets/ibrahim-profile.png` — profile photo
+
+## Projects Shown
+
+- **Hunar Hub Website** — ICT team project (live: https://abdullah302786.github.io/hunar-hub-website/)
+- **Hospital Management System** — C++ academic project (in progress)
+
+## How to Run
+
+Open `index.html` in a web browser, or visit the live GitHub Pages link above.
