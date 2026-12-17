@@ -47,7 +47,7 @@ section { scroll-margin-top: 92px; }
 }
 
 /* Hero */
-.hero { padding: 158px 0 96px; }
+.hero { padding-top: 158px; padding-bottom: 96px; }
 .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 64px; align-items: center; }
 .eyebrow {
   color: #0c5b45; font-size: 12px; font-weight: 700;
@@ -99,7 +99,7 @@ section { scroll-margin-top: 92px; }
 .portrait-badge .dot { width: 10px; height: 10px; border-radius: 50%; background: #0c5b45; flex: none; }
 
 /* Sections */
-.section { padding: 92px 0; }
+.section { padding-top: 92px; padding-bottom: 92px; }
 .section.alt { background: #ffffff; border-top: 1px solid #eee5d6; border-bottom: 1px solid #eee5d6; }
 .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 48px; }
 .section-head h2 { font-size: 46px; line-height: 1.12; margin: 0; letter-spacing: -0.5px; }
@@ -239,7 +239,7 @@ section { scroll-margin-top: 92px; }
 .contact-line a, .contact-line strong { font-family: Georgia, serif; font-size: 24px; font-weight: 500; color: #171512; word-break: break-word; }
 .contact-line a:hover { color: #0c5b45; }
 .footer {
-  border-top: 1px solid #e7dfd2; padding: 30px 0 36px;
+  border-top: 1px solid #e7dfd2; padding-top: 30px; padding-bottom: 36px;
   display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap;
   color: #7a7264; font-size: 14px;
 }
@@ -281,7 +281,7 @@ section { scroll-margin-top: 92px; }
   .hero h1 { font-size: 43px; }
   .hero-lead { font-size: 17px; }
   .portrait-frame img { height: 420px; }
-  .section { padding: 64px 0; }
+  .section { padding-top: 64px; padding-bottom: 64px; }
   .section-head h2 { font-size: 34px; }
   .big-copy { font-size: 21px; }
   .stats, .achievement-grid { grid-template-columns: 1fr; }
