@@ -254,9 +254,9 @@ section { scroll-margin-top: 92px; }
   .skill-bar i { transform: none; transition: none; }
 }
 
-/* Responsive */
+/* Responsive */@media (max-width: 1100px) {  .brand small { display: none; }  .hero h1 { font-size: 58px; }  .hero-grid { gap: 40px; }}
 @media (max-width: 980px) {
-  .hero-grid, .about-grid { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
   .hero { padding-top: 132px; }
   .hero h1 { font-size: 54px; }
   .portrait { margin-top: 12px; }
@@ -278,7 +278,7 @@ section { scroll-margin-top: 92px; }
   .nav-links.open { display: flex; }
   .nav-link { padding: 11px 12px; }
   .nav-cta { text-align: center; margin-top: 8px; }
-  .hero h1 { font-size: 43px; }
+  .hero-grid { grid-template-columns: 1fr; } .hero h1 { font-size: 43px; }
   .hero-lead { font-size: 17px; }
   .portrait-frame img { height: 420px; }
   .section { padding-top: 64px; padding-bottom: 64px; }
